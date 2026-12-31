@@ -1,0 +1,25 @@
+# PlyGrid — Browser-Based Plywood Cut List Optimizer & CNC DXF Sheet Nesting
+
+> PlyGrid is a 100% browser-based 2D sheet goods cut list optimizer for woodworkers, cabinetmakers, and CNC shops. Enter parts and sheet sizes (e.g., 4×8 ft / 96×48 in or metric mm), account for saw blade kerf and grain direction, and export saw-ready PDF cut maps or CNC DXF files.
+
+## Core Capabilities
+- **Zero-Signup Browser Optimizer**: Runs 100% locally in your browser with instant SVG cutting map previews.
+- **Imperial & Metric Units**: Supports inches (4×8 ft, 5×5 Baltic birch) and millimeters (2440×1220 mm) with exact saw kerf compensation and wood grain lock.
+- **Exports**: Clean printable PDF cut sheets (3 free/day, unlimited in Pro) and CNC-ready DXF vector export with STOCK + CUT layers (Pro).
+
+## Pricing
+- **Free Tier**: Up to 15 parts per layout, 3 free PDF cut sheets/day, Imperial & Metric, kerf & grain lock, zero signup.
+- **PlyGrid Pro**: $9/month or $79/year (save 27%). Unlimited parts & multi-sheet optimization, unlimited clean PDF cut sheets, CNC DXF export, and material/offcut cost summary (via Paddle).
+
+## Key Pages
+- Home & Optimizer: https://plygrid.pages.dev/
+- 4×8 Plywood Cut Calculator: https://plygrid.pages.dev/4x8-plywood-cut-calculator.html
+- Cabinet Cut List Optimizer: https://plygrid.pages.dev/cabinet-cut-list-optimizer.html
+- Table Saw Sheet Layout: https://plygrid.pages.dev/table-saw-sheet-layout.html
+- CNC DXF Sheet Nesting: https://plygrid.pages.dev/cnc-dxf-sheet-nesting.html
+- PlyGrid vs CutList Optimizer: https://plygrid.pages.dev/plygrid-vs-cutlist-optimizer.html
+- Calculadora de Cortes de Madera (ES): https://plygrid.pages.dev/es-calculadora-cortes-madera.html
+- Calculateur de Découpe Bois (FR): https://plygrid.pages.dev/fr-calculateur-decoupe-bois.html
+- Terms: https://plygrid.pages.dev/terms.html
+- Privacy: https://plygrid.pages.dev/privacy.html
+- Refunds: https://plygrid.pages.dev/refunds.html

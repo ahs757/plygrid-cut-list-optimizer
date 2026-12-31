@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de Cortes de Madera y Melamina Gratis (Optimizador 2D) — PlyGrid</title>
+<meta name="description" content="Optimizador gratuito de cortes de tableros de madera, MDF y melamina 2440x1220 mm en el navegador. Calcula grosor de sierra (kerf), dirección de veta y exporta planos PDF y DXF.">
+<link rel="canonical" href="https://plygrid.pages.dev/es-calculadora-cortes-madera.html">
+<link rel="alternate" hreflang="en" href="https://plygrid.pages.dev/">
+<link rel="alternate" hreflang="es" href="https://plygrid.pages.dev/es-calculadora-cortes-madera.html">
+<link rel="alternate" hreflang="fr" href="https://plygrid.pages.dev/fr-calculateur-decoupe-bois.html">
+<link rel="preconnect" href="https://cdn.paddle.com" crossorigin>
+<link rel="preconnect" href="https://buy.paddle.com" crossorigin>
+<link rel="preconnect" href="https://checkout-service.paddle.com" crossorigin>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top" id="top">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="12" y1="3" x2="12" y2="12"/></svg>
+    </span>
+    PlyGrid
+  </a>
+  <nav aria-label="Main">
+    <a href="index.html">English</a>
+    <a href="fr-calculateur-decoupe-bois.html">Français</a>
+    <a href="#pricing" data-paid>Precios</a>
+    <a href="#" id="acct">Sign in</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Optimizador de tableros 2440 × 1220 mm · grosor de sierra (3.2 mm) y dirección de veta</p>
+      <h1>Calculadora de Cortes de Madera y Melamina</h1>
+      <p class="where">Aprovecha al máximo cada tablero de melamina, MDF o contrachapado. Introduce tus piezas en milímetros o pulgadas y obtén al instante el plano de corte para sierra de mesa o CNC, sin registro.</p>
+    </div>
+    <p class="proof">100% en tu navegador · sin descargas · exportación instantánea a PDF y DXF para CNC</p>
+  </section>
+
+  <section class="tool" id="tool" aria-label="Calculadora de cortes de madera">
+    <div id="tool-root"></div>
+    <p class="meter" id="meter" role="status"></p>
+  </section>
+
+  <section class="pricing" id="pricing" data-paid>
+    <h2>Planes Simples para Taller</h2>
+    <div class="plans-grid">
+      <div class="plan-card">
+        <div>
+          <div class="plan-name">Gratis</div>
+          <div class="plan-price num">$0 <span>siempre</span></div>
+          <ul class="plan-list">
+            <li>Hasta 15 piezas por proyecto</li>
+            <li>3 planos PDF gratis por día</li>
+            <li>Milímetros (mm) y pulgadas (in)</li>
+          </ul>
+        </div>
+        <a class="btn-sec" href="#tool" style="text-decoration:none;">Usar Gratis</a>
+      </div>
+      <div class="plan-card">
+        <div>
+          <div class="plan-name">Pro Mensual</div>
+          <div class="plan-price num">$9 <span>/mes · cancela cuando quieras</span></div>
+          <ul class="plan-list">
+            <li>Piezas y tableros ilimitados</li>
+            <li>PDF limpio sin marca de agua</li>
+            <li>Exportación DXF para CNC</li>
+          </ul>
+        </div>
+        <button type="button" class="btn-sec" onclick="document.getElementById('buy-pro-mo').click()">Empezar Mensual ($9/mes)</button>
+      </div>
+      <div class="plan-card featured">
+        <div>
+          <div class="plan-name">Pro Anual (Ahorra 27%)</div>
+          <div class="plan-price num">$79 <span>/año ($6.58/mes)</span></div>
+          <ul class="plan-list">
+            <li>Todo lo de Pro Mensual</li>
+            <li>Exportaciones DXF y PDF ilimitadas</li>
+            <li>Garantía de reembolso de 7 días</li>
+          </ul>
+        </div>
+        <button type="button" class="btn-primary" onclick="document.getElementById('buy-pro-yr').click()">Plan Anual ($79/año)</button>
+      </div>
+    </div>
+    <p class="fine">Pago seguro procesado por Paddle. Cancela en cualquier momento desde tu recibo.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>PlyGrid</span>
+  <a href="index.html">English</a>
+  <a href="fr-calculateur-decoupe-bois.html">Français</a>
+  <a href="4x8-plywood-cut-calculator.html">4×8 Plywood</a>
+  <a href="terms.html">Terms</a>
+  <a href="privacy.html">Privacy</a>
+  <a href="refunds.html">Refunds</a>
+</footer>
+
+<dialog id="paywall-dlg" aria-labelledby="paywall-title">
+  <div class="dlg-hd">
+    <h2 id="paywall-title" style="font-size:18px;">Desbloquear Exportación Pro</h2>
+    <button type="button" id="paywall-close" class="icon-btn" aria-label="Close">×</button>
+  </div>
+  <p id="paywall-reason" style="font-size:13px;color:rgba(71,85,105,1);"></p>
+  <ul class="dlg-perks">
+    <li>✓ Piezas y tableros ilimitados</li>
+    <li>✓ Exportación DXF con capas para CNC</li>
+    <li>✓ Planos PDF ilimitados sin marca de agua</li>
+  </ul>
+  <div class="dlg-actions">
+    <button type="button" id="buy-pro-yr" class="btn-primary">Pro Anual — $79 / año (Ahorra 27%)</button>
+    <button type="button" id="buy-pro-mo" class="btn-sec">Pro Mensual — $9 / mes</button>
+  </div>
+  <p class="dlg-trust">Activación instantánea · Pago seguro Paddle · 7 días de garantía</p>
+  <p id="paywall-status" class="fine" role="status"></p>
+</dialog>
+
+<dialog id="auth" aria-labelledby="auth-title">
+  <form id="auth-form" autocomplete="on">
+    <h2 id="auth-title" style="font-size:18px;margin-bottom:8px;">Sign in</h2>
+    <p id="auth-msg" class="fine" role="status"></p>
+    <label class="field-lbl" for="auth-email" style="margin-top:10px;">Email</label>
+    <input id="auth-email" class="ctrl-in" type="email" autocomplete="email" required>
+    <label class="field-lbl" for="auth-pw" style="margin-top:10px;">Password (8+ characters)</label>
+    <input id="auth-pw" class="ctrl-in" type="password" autocomplete="current-password" minlength="8" required>
+    <div style="display:flex;gap:8px;margin-top:14px;">
+      <button class="btn-primary" id="auth-in" type="button" style="flex:1;">Sign in</button>
+      <button class="btn-sec" id="auth-up" type="button" style="flex:1;">Create account</button>
+    </div>
+    <p class="fine"><a href="#" id="auth-forgot">Forgot password</a> · <a href="#" id="auth-close">Close</a></p>
+  </form>
+</dialog>
+<p id="toast" class="toast" role="status" hidden></p>
+
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js" async></script>
+<script src="config.js"></script>
+<script src="core.js"></script>
+<script src="tool.js"></script>
+<script>if (window.Site && window.Site.mount) window.Site.mount();</script>
+</body>
+</html>
